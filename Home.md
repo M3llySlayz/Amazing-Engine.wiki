@@ -4,6 +4,8 @@ This is where features ***unique*** to Amazing Engine are documented.
 
 Things like LUA functions can be found in the [Psych Wiki](https://github.com/ShadowMario/FNF-PsychEngine/wiki), and anything related to 4K+ should be looked for in Psych Engine with Extra Keys' [source code](https://github.com/tposejank/FNF-PsychEngine).
 
+More will come to this wiki as features are added.
+
 # Frequently Asked Questions
 
 ## What is this engine's goal?
