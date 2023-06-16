@@ -6,5 +6,6 @@ This page documents stuff you wouldn't normally figure out by yourself that ***d
 
 ## As of 0.4, you can...
 
-* Use the mouse to click options on the Main Menu, as well as scroll and click through *every* menu
-* Press Middle Click on the Story/Freeplay menus to scroll through difficulties
+* Use the mouse to click options through *every* menu
+* Use Opponent Play to try the other side.
+* Do other things I keep forgetting (writing the changelog for this update is gonna be really hard lol)
