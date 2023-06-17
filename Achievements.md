@@ -8,7 +8,7 @@ In your mod's root folder (y'know, the one with pack.json), make a folder called
 
 Once there, prepare yourself.
 
-### JSON
+## JSON
 
 Make a JSON called whatever you want, and use this code as reference:
 
@@ -27,7 +27,7 @@ Make a JSON called whatever you want, and use this code as reference:
 }
 ```
 
-## Whoa, that's a lot of properties. What means what?
+### Whoa, that's a lot of properties. What means what?
 
 * Name - Self explanatory.
 * Desc - Description, self explanatory.
@@ -59,13 +59,13 @@ Make a JSON called whatever you want, and use this code as reference:
 Note that this has the effect that clearAchievements has, and will wipe ALL other achievements from the menu. **First element is name, second is description,
 third is the save tag and icon file name, and fourth is the invisibility until unlocked.**
 
-### LUA
+## LUA
 
 Lua is nothing special, though there are some differences.
 Just use `giveAchievement(put the save tag here)` to unlock the achievement.
 If the achievement is already unlocked or the achievement doesn't exist or the LUA script isn't defined in `lua_code`, giveAchievement is ignored.
 
 
-### Images
+## Images
 
 Put your achievement image in `images/achievements` with the same name as the save tag for your achievement.
