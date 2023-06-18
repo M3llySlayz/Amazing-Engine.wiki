@@ -38,6 +38,6 @@ As for images, your category picture should go in `images/categories`, with the 
 
 As of right now, here are some features that are *planned* for categories, but not currently in the game.
 
-* Locked and Hidden Categories, just like weeks. (FULLY ACCOMPLISHED)
+* (**Fully Completed!**) Locked and Hidden Categories, just like weeks.
 * Unlock conditions codable through LUA.
-* **MAYBE:** Secret code combos in the category menu to unlock categories?
+* (**Maybe**) Secret code combos in the category menu to unlock categories?
