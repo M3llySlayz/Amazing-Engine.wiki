@@ -26,13 +26,13 @@ This will be where all of your categories go. (If that wasn't obvious)
 
 The next step here is to make a category file, but at the moment, there is no editor, so you **will have to edit it manually**. Fortunately, I can start you off!
 
-[Attached is a category file used for testing.](https://cdn.discordapp.com/attachments/742838302968774820/1119409602472202290/Test1.json) Adding songs is as simple as copying, pasting, and editing a line, and adding a category is as simple as copying, pasting, renaming, and editing the file in the same folder!
+[Attached is a category file used for testing.](https://cdn.discordapp.com/attachments/1089198419031101463/1120016569225969674/custom.json) Adding songs is as simple as copying, pasting, and editing a line, and adding a category is as simple as copying, pasting, renaming, and editing the file in the same folder! **Your file name must match the category name!!**
 
 In the end, your folder and files should look something like this:
 
 ![Image of a Finished Example](https://github.com/M3llySlayz/Amazing-Engine/assets/78555659/520f3a4c-2a23-4671-b8e7-18663d6fbfcb)
 
-As for images, your category picture should go in `images/categories`, with the same name as your category. ***(NOT THE DISPLAY NAME, THE CATEGORY NAME)***
+As for images, your category picture should go in `images/categories`, with the same name as your category. **NOT THE DISPLAY NAME, THE CATEGORY NAME!**
 
 # Other Info
 
