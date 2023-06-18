@@ -8,7 +8,7 @@ This is part of the new system we've developed to help mods better organize them
 
 # What are Freeplay Categories?
 
-Freeplay Categories, or just FreeCats for short (maybe we shouldn't call it that) are tabs organizing every song into a section you decide.
+Freeplay Categories are tabs organizing every song into a section you decide. (The idea was originally from Dave and bambi)
 These songs don't have to be in the same week, or even in a week at all, and you can change the difficulty set for each one.
 This makes it easier to make super big mods with way too many songs, or even to just distinguish between one mod and another. (Ever had a chaotic Freeplay like this?)
 
