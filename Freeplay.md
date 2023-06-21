@@ -34,10 +34,19 @@ In the end, your folder and files should look something like this:
 
 As for images, your category picture should go in `images/categories`, with the same name as your category. **NOT THE DISPLAY NAME, THE CATEGORY NAME!**
 
-# Other Info
+##  My category is locked. How do I unlock it?
 
-As of right now, here are some features that are *planned* for categories, but not currently in the game.
+So you've made it to the point where your category fully works and all, but now you have to actually open it. What do you do?
 
-* (**Fully Completed!**) Locked and Hidden Categories, just like weeks.
-* (**Fully Completed!**) Unlock conditions codable through LUA (✔️) or JSON (➖).
-* (**Maybe**) Secret code combos in the category menu to unlock categories?
+![image](https://github.com/M3llySlayz/Amazing-Engine/assets/78555659/774782f6-a851-41ff-b326-436ae5c57154)
+
+Simple! You can unlock any category however you want simply by using `unlockCategory(name of it here)` in LUA.
+
+Example:
+```lua
+function onEndSong()
+    if isStoryMode then
+       unlockCategory(Week2)
+    end
+end
+```
