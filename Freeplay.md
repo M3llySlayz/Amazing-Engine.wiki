@@ -16,7 +16,8 @@ This makes it easier to make super big mods with way too many songs, or even to 
 
 (Note that each of these songs is in an entirely separate mod from each other.)
 
-## Okay, then how do I make one?
+# Frequently Asked Questions (FAQ)
+##  How do I make a Freeplay Category?
 
 In your root mod folder (the one where your pack.json is) make a new folder called `categories`.
 
@@ -38,7 +39,7 @@ As for images, your category picture should go in `images/categories`, with the 
 
 So you've made it to the point where your category fully works and all, but now you have to actually open it. What do you do?
 
-![image](https://github.com/M3llySlayz/Amazing-Engine/assets/78555659/774782f6-a851-41ff-b326-436ae5c57154)
+![Image of a category that is locked](https://github.com/M3llySlayz/Amazing-Engine/assets/78555659/774782f6-a851-41ff-b326-436ae5c57154)
 
 Simple! You can unlock any category however you want simply by using `unlockCategory(name of it here)` in LUA.
 
@@ -50,3 +51,13 @@ function onEndSong()
     end
 end
 ```
+
+## My Category isn't working. How do I fix it?
+
+The Freeplay category system is written to read files with the same name as the category name. However, you made a mistake. **The category file name doesn't match the category name.**]
+
+![Image of a category file name that doesn't match the category name](https://github.com/M3llySlayz/Amazing-Engine/assets/99929173/fd957f20-e170-4a23-9bc0-fed7d7a5024f)
+
+In order to fix it, check the category file and see if the category name matches the file name.
+
+**Now you finally got it to work!**
