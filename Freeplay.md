@@ -35,7 +35,7 @@ In the end, your folder and files should look something like this:
 
 As for images, your category picture should go in `images/categories`, with the same name as your category. **NOT THE DISPLAY NAME, THE CATEGORY NAME!**
 
-##  My category is locked. How do I unlock it?
+##  How do I unlock a category?
 
 So you've made it to the point where your category fully works and all, but now you have to actually open it. What do you do?
 
@@ -58,6 +58,8 @@ The Freeplay category system is written to read files with the same name as the 
 
 ![Image of a category file name that doesn't match the category name](https://github.com/M3llySlayz/Amazing-Engine/assets/99929173/fd957f20-e170-4a23-9bc0-fed7d7a5024f)
 
-In order to fix it, check the category file and see if the category name matches the file name.
+In order to fix it, check the category file and see if the category file name is matched. If it isn't, change the file name of the category, or if the category name doesn't match the file name, you can just change the ``name`` value in it.
+
+![Image of inside a category file](https://github.com/M3llySlayz/Amazing-Engine/assets/99929173/6e8818ba-632f-4261-b224-115ca7669be2)
 
 **Now you finally got it to work!**
