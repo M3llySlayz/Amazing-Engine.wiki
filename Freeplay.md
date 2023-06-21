@@ -26,7 +26,7 @@ This will be where all of your categories go. (If that wasn't obvious)
 
 The next step here is to make a category file, but at the moment, there is no editor, so you will have to **edit it manually**. Fortunately, I can start you off!
 
-[Attached is a category file used for testing.](https://cdn.discordapp.com/attachments/1089198419031101463/1120016569225969674/custom.json) Adding songs is as simple as copying, pasting, and editing a line, and adding a category is as simple as copying, pasting, renaming, and editing the file in the same folder! **NOTE: Your file name must match the category name!!**
+[Attached is a category file used for testing.](https://cdn.discordapp.com/attachments/1089198419031101463/1120881639355060334/custom.json) Adding songs is as simple as copying, pasting, and editing a line, and adding a category is as simple as copying, pasting, renaming, and editing the file in the same folder! **NOTE: Your file name must match the category name!!**
 
 
 In the end, your folder and files should look something like this:
