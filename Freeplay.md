@@ -52,14 +52,13 @@ function onEndSong()
 end
 ```
 
-## My Category isn't working. How do I fix it?
-
-The Freeplay category system is written to read files with the same name as the category name. However, you made a mistake. **The category file name doesn't match the category name.**
+## All the songs in my category aren't working, and I don't think it's my chart files.
+The Freeplay category system is written to read files with the same name as the category name. However, you may have made a mistake. **In the case that category file name doesn't match the category name, do this.**
 
 ![Image of a category file name that doesn't match the category name](https://github.com/M3llySlayz/Amazing-Engine/assets/99929173/fd957f20-e170-4a23-9bc0-fed7d7a5024f)
 
-In order to fix it, check the category file and see if the category file name is matched. If it isn't, change the file name of the category, or if the category name doesn't match the file name, you can just change the ``category`` value in it.
+Check the category file and see if the category file name is matched. If it isn't, change the file name of the category, or if the category name doesn't match the file name, you can just change the `category` value in it.
 
 ![Image of inside a category file](https://github.com/M3llySlayz/Amazing-Engine/assets/99929173/6e8818ba-632f-4261-b224-115ca7669be2)
 
-**Now you finally got it to work!**
+Everything should be working now, check in with the [Discord](https://discord.gg/KjeeBQ3fh3) if it still isn't working.
