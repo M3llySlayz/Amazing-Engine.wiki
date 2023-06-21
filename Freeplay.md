@@ -46,7 +46,7 @@ Example:
 ```lua
 function onEndSong()
     if isStoryMode then
-       unlockCategory(Week2)
+       unlockCategory('Week2')
     end
 end
 ```
