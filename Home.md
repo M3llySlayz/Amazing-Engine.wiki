@@ -6,7 +6,7 @@ Things like LUA functions can be found in the [Psych Wiki](https://github.com/Sh
 
 More will come to this wiki as features are added.
 
-# Frequently Asked Questions
+# Frequently Asked Questions (FAQ)
 
 ## What is this engine's goal?
 
