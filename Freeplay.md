@@ -54,7 +54,7 @@ end
 
 ## My Category isn't working. How do I fix it?
 
-The Freeplay category system is written to read files with the same name as the category name. However, you made a mistake. **The category file name doesn't match the category name.**]
+The Freeplay category system is written to read files with the same name as the category name. However, you made a mistake. **The category file name doesn't match the category name.**
 
 ![Image of a category file name that doesn't match the category name](https://github.com/M3llySlayz/Amazing-Engine/assets/99929173/fd957f20-e170-4a23-9bc0-fed7d7a5024f)
 
