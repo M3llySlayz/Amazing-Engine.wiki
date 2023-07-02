@@ -39,7 +39,7 @@ From there, you may have to do some research to get what you're looking for from
 
 In any LUA script, to grab the option data you're looking for, just do `getOptionSave('your option variable name here in quotes', true)`.
 
-The `true` in that statement means that the option you're grabbing is a *modded* option. **This means you can also use this function for *default* options if you need.
+The `true` in that statement means that the option you're grabbing is a *modded* option. **This means you can also use this function for *default* options if you need.**
 You can also grab the options of other mods, by doing `getOptionSave('the option name in quotes', true, "the mod folder of the option you're grabbing in quotes")`
 The same holds true for setting data (`setOptionSave()`), but remember to run `saveSettings` after setting it if you want it to stay that way.
 
