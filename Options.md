@@ -44,7 +44,7 @@ In any LUA script, to grab the option data you're looking for, just do `getOptio
 
 The `true` in that statement means that the option you're grabbing is a *modded* option. **This means you can also use this function for *default* options if you need.**
 You can also grab the options of other mods, by doing `getOptionSave('the option name in quotes', true, "the mod folder of the option you're grabbing in quotes")`
-The same holds true for setting data (`setOptionSave()`), but remember to run `saveSettings` after setting it if you want it to stay that way.
+The same holds true for setting data (`setOptionSave()`), but remember to run `saveSettings()` after setting it if you want it to stay that way.
 
 As for loading every option so as not to get outdated values, you can do `loadJsonOptions()`. If you want to include the global mods folder in loading, do `loadJsonOptions(true)`, and if you want other mod folders, you can mix it up with `loadJsonOptions(true, {'one mod folder in quotes', 'yet another folder in quotes', 'you get the idea'})`.
 
