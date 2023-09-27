@@ -9,9 +9,12 @@ In your mod's root folder (y'know, the one with pack.json), make a folder called
 The next folder you make will actually depend on where you want this option to go. You have more choices than usual due to Amazing Engine's extra options, so here's a list.
 * GameplaySettingsSubstate
 * GraphicsSettingsSubstate
-* VisualsAndUISubstate
-* MusicSettingsSubstate
-* DevSettingsSubstate (Note that putting options in here will require Dev Mode to access them.)
+* VisualsSubState
+* UISubState
+* MusicSettingsSubState
+* NoteSettingsSubState
+* OtherSettingsSubState
+* DevSettingsSubState (Note that putting options in here will require Dev Mode to access them.)
 
 From there, you may have to do some research to get what you're looking for from your option, but here's two simple pieces of code for you to put in a JSON with the name of your choosing.
 
