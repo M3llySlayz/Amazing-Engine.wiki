@@ -7,8 +7,8 @@ In your mod's root folder (y'know, the one with pack.json), make a folder called
 ![image](https://github.com/M3llySlayz/Amazing-Engine/assets/78555659/1f6d18e8-eb17-4e0a-bf6e-9906f4f25760)
 
 The next folder you make will actually depend on where you want this option to go. You have more choices than usual due to Amazing Engine's extra options, so here's a list.
-* GameplaySettingsSubstate
-* GraphicsSettingsSubstate
+* GameplaySettingsSubState
+* GraphicsSettingsSubState
 * VisualsSubState
 * UISubState
 * MusicSettingsSubState
