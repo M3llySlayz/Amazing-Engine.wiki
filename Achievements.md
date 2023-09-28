@@ -62,7 +62,7 @@ third is the save tag and icon file name, and fourth is the invisibility until u
 ## LUA
 
 Lua is nothing special, though there are some differences.
-Just use `giveAchievement(put the save tag here)` to unlock the achievement.
+Just use `giveAchievement('put the save tag here in quotes')` to unlock the achievement.
 If the achievement is already unlocked or the achievement doesn't exist or the LUA script isn't defined in `lua_code`, giveAchievement is ignored.
 
 
